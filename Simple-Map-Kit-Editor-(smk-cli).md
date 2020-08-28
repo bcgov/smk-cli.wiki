@@ -23,8 +23,6 @@ Or locally (for experts only):
 Once installed globally, test that the smk command works:
 
 > smk help
-(Usage information)
-
 
 
 Creation of a mapping application is done via the command line: 
