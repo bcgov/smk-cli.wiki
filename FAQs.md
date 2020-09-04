@@ -1,4 +1,4 @@
-**Do I need to write code to make a map with SMK?**
+**Do I need to write code to make a map with SMK?**<br/>
 If out of the box functionality is sufficient to your business/end user needs then you do not have to write code.  The SMK Editor will create all code that is required.
 
 **Do I need to be a web developer to make a map with SMK?**
