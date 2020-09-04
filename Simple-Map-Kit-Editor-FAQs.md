@@ -9,3 +9,9 @@ Yes - the SMK is an open source project hosted in GitHub under the Apache 2.0 li
 
 **Can I write code for a map I've created?**<br/>
 Yes - configuration files, HTML, and Javascript can be modified to customize what the SMK Editor created for you.  Caveat: significant changes may not be interpreted well by the SMK Editor.  Once you start down this path you are leaving the Editor realm and entering Experienced Developer territory - proceed with caution!
+
+**What functionality is included in the SMK?**
+
+**What is NodeJS and why do I need it?**
+
+**What is the difference between SMK and the SMK-CLI products?**
