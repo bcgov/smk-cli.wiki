@@ -1,17 +1,41 @@
-**Do I need to write code to make a map with SMK?**<br/>
+**Do I need to write code to make a map with SMK?**
+
 The SMK includes many basic web mapping features.  If out of the box functionality is sufficient to your business/end user needs then you do not have to write code.  The SMK Editor will create all code that is required to run a map.
 
-**Do I need to be a web developer to make a map with SMK?**<br/>
+**Do I need to be a web developer to make a map with SMK?**
+
 The creation of a map using the Simple Map Kit Editor requires little to no code writing skills whatsoever.  However, what is created will need to be stored somewhere in order to maintain and possibly deploy it to a hosting environment.  Code management skills (experience with GitHub or similar) are beneficial in taking what you've created to a Production state.
 
-**Can I write code for the Simple Map Kit?**<br/>
+**Can I write code for the Simple Map Kit?**
+
 Yes - the SMK is an open source project hosted in GitHub under the Apache 2.0 license.  We welcome constructive input from anyone and code contributions from the Developer Community.
 
-**Can I write code for a map I've created?**<br/>
+**Can I write code for a map I've created?**
+
 Yes - configuration files, HTML, and Javascript can be modified to customize what the SMK Editor created for you.  Caveat: significant changes may not be interpreted well by the SMK Editor.  Once you start down this path you are leaving the Editor realm and entering Experienced Developer territory - proceed with caution!
 
 **What functionality is included in the SMK?**
 
+SMK supports 3 types of layers (ESRI Dynamic, WMS and GeoJSON). It supports:
+- zooming and panning the map
+- showing information about the current location
+- clicking on a map features to show its properties
+- adding and removing features in a selection set
+- searching for places and landmarks by name
+- finding the best route between points
+- marking the map with annotations
+- measuring distances and areas
+
 **What is NodeJS and why do I need it?**
 
+[Node JS](https://nodejs.org/en/)  is a JavaScript runtime built on Chrome's V8 JavaScript engine.
+The smk-cli tool is written in Javascript, and needs the NodeJS runtime in order to run on your machine.
+
 **What is the difference between SMK and the SMK-CLI products?**
+
+SMK is the Javascript library that provides the map functions. 
+It runs in the browser, as part of a webpage. 
+SMK always needs to be started with a configuration, telling it what layers and tools to show the user.
+
+SMK-CLI is a tool for constructing this configuration and testing it in SMK.
+SMK-CLI can also create a new skeleton web page to start a new application.
