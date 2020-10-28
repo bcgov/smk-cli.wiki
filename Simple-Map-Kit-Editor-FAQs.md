@@ -1,3 +1,17 @@
+**What is NodeJS and why do I need it?**
+
+[Node JS](https://nodejs.org/en/)  is a JavaScript runtime built on Chrome's V8 JavaScript engine.
+The smk-cli tool is written in Javascript, and needs the NodeJS runtime in order to run on your machine.
+
+**What is the difference between SMK and the SMK-CLI products?**
+
+SMK is the Javascript library that provides the map functions. 
+It runs in the browser, as part of a webpage. 
+SMK always needs to be started with a configuration, telling it what layers and tools to show the user.
+
+SMK-CLI is a tool for constructing this configuration and testing it in SMK.
+SMK-CLI can also create a new skeleton web page to start a new application.
+
 **Do I need to write code to make a map with SMK?**
 
 The SMK includes many basic web mapping features.  If out of the box functionality is sufficient to your business/end user needs then you do not have to write code.  The SMK Editor will create all code that is required to run a map.
@@ -25,20 +39,6 @@ SMK supports 3 types of layers (ESRI Dynamic, WMS and GeoJSON). It supports:
 - finding the best route between points
 - marking the map with annotations
 - measuring distances and areas
-
-**What is NodeJS and why do I need it?**
-
-[Node JS](https://nodejs.org/en/)  is a JavaScript runtime built on Chrome's V8 JavaScript engine.
-The smk-cli tool is written in Javascript, and needs the NodeJS runtime in order to run on your machine.
-
-**What is the difference between SMK and the SMK-CLI products?**
-
-SMK is the Javascript library that provides the map functions. 
-It runs in the browser, as part of a webpage. 
-SMK always needs to be started with a configuration, telling it what layers and tools to show the user.
-
-SMK-CLI is a tool for constructing this configuration and testing it in SMK.
-SMK-CLI can also create a new skeleton web page to start a new application.
 
 **I want to use Geoserver layers on my map but the number of features returned seems limited.  What's the deal?**
 
