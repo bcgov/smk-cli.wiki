@@ -42,7 +42,7 @@ SMK-CLI can also create a new skeleton web page to start a new application.
 
 **I want to use Geoserver layers on my map but the number of features returned seems limited.  What's the deal?**
 
-If you're using Geoserver Web Feature Services (WFS) to access vector data you will encounter a feature limit.  The BC Gov limit is currently 500 features.  This may be why you find gaps in the data. If you need to cluster the data you can reference it via Web Map Services (WMS) and specify an output type of application/json.  WMS does not have such a limit.
+If you're using Geoserver Web Feature Services (WFS) to access vector data you will encounter a feature limit.  The BC Gov limit is currently 500 features.  This may be why you find gaps in the data. If you need to cluster the data you can reference it via Web Map Services (WMS) and specify an format (output) type of **&format=application/json;type=geojson**  WMS does not have the same limit as WFS.
 
 Example WFS: 
 http://openmaps.gov.bc.ca/geo/ows?service=WFS&version=2.0&request=GetFeature&typeName=pub:WHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW&outputFormat=application/json&srsname=EPSG:4326
