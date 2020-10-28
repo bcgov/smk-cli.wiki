@@ -39,3 +39,15 @@ SMK always needs to be started with a configuration, telling it what layers and 
 
 SMK-CLI is a tool for constructing this configuration and testing it in SMK.
 SMK-CLI can also create a new skeleton web page to start a new application.
+
+**I want to use Geoserver layers on my map but the number of features returned seems limited.  What's up?**
+
+If you're using Geoserver Web Feature Services (WFS) to access vector data you will encounter a feature limit.  The BC Gov limit is currently 500 features.  This may be why you find gaps in the data. If you need to cluster the data you can reference it via Web Map Services (WMS) and specify an output type of application/json.  WMS does not have such a limit.
+
+Example WFS: 
+http://openmaps.gov.bc.ca/geo/ows?service=WFS&version=2.0&request=GetFeature&typeName=pub:WHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW&outputFormat=application/json&srsname=EPSG:4326
+
+Example WMS:
+https://openmaps.gov.bc.ca/geo/pub/WHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW/ows?service=WMS&request=GetMap&version=1.1.1&layers=pub%3AWHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW&styles=3601&format=application/json;type=geojson&transparent=true&cql_filter=include&srs=EPSG%3A4326&width=645&height=728&bbox=-131.8579103,46.6645175,-117.6855469,56.547372
+ 
+
