@@ -9,16 +9,16 @@ SMK is the Javascript library that provides the map functions.
 It runs in the browser, as part of a webpage. 
 SMK always needs to be started with a configuration, telling it what layers and tools to show the user.
 
-SMK-CLI is a tool for constructing this configuration and testing it in SMK.
+SMK-CLI is a tool for constructing this configuration and testing it via the SMK Editor.
 SMK-CLI can also create a new skeleton web page to start a new application.
 
 **Do I need to write code to make a map with SMK?**
 
-The SMK includes many basic web mapping features.  If out of the box functionality is sufficient to your business/end user needs then you do not have to write code.  The SMK Editor will create all code that is required to run a map.
+The SMK includes many web mapping features.  If out of the box functionality is sufficient to your business/end user needs then you do not have to write code.  The SMK Editor will create all code that is required to run a map.
 
 **Do I need to be a web developer to make a map with SMK?**
 
-The creation of a map using the Simple Map Kit Editor requires little to no code writing skills whatsoever.  However, what is created will need to be stored somewhere in order to maintain and possibly deploy it to a hosting environment.  Code management skills (experience with GitHub or similar) are beneficial in taking what you've created to a Production state.
+The creation of a map using the SMK Editor requires little to no code writing skills whatsoever.  However, what is created will need to be stored somewhere in order to maintain and possibly deploy it to a hosting environment.  Code management skills (experience with GitHub or similar) are beneficial in taking what you've created to a Production state.
 
 **Can I write code for the Simple Map Kit?**
 
