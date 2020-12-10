@@ -30,7 +30,10 @@ Yes - configuration files, HTML, and Javascript can be modified to customize wha
 
 **What functionality is included in the SMK?**
 
-SMK supports 3 types of layers (ESRI Dynamic, WMS and GeoJSON). It supports:
+SMK supports the consumption of the following types of data access:
+ESRI Dynamic (MPCM Layer Catalog), WMS/WFS (Geoserver), CSV and GeoJSON. 
+
+Functionally, the SMK supports:
 - zooming and panning the map
 - showing information about the current location
 - clicking on a map features to show its properties
