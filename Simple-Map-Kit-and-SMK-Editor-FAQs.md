@@ -79,12 +79,12 @@ There is room for expansion; please submit requests and uses cases via the [SMK 
 
 **I want to use Geoserver layers on my map but the number of features returned seems limited.  What's the deal?**
 
-If you're using Geoserver Web Feature Services (WFS) to access vector data you will encounter a feature limit.  The BC Gov limit is currently 500 features.  This may be why you find gaps in the data. If you need to cluster the data you can reference it via Web Map Services (WMS) and specify an format (output) type of **&format=application/json;type=geojson**  WMS does not have the same limit as WFS *but* you must ensure that your bbox is large enough to encompass all features.
+If you're using Geoserver Web Feature Services (WFS) to access vector data you will encounter a feature limit.  The BC Gov limit is currently 500 features.  This may be why you find gaps in the data. If you need to cluster the data you can reference it via Web Map Services (WMS) and specify an format (output) type of `&format=application/json;type=geojson`.  WMS does not have the same limit as WFS *but* you must ensure that your bbox is large enough to encompass all features.
 
-Example WFS: 
-http://openmaps.gov.bc.ca/geo/ows?service=WFS&version=2.0&request=GetFeature&typeName=pub:WHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW&outputFormat=application/json&srsname=EPSG:4326
+Example WFS (limited to 500 features): 
+`http://openmaps.gov.bc.ca/geo/ows?service=WFS&version=2.0&request=GetFeature&typeName=pub:WHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW&outputFormat=application/json&srsname=EPSG:4326`
 
 Example WMS:
-https://openmaps.gov.bc.ca/geo/pub/WHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW/ows?service=WMS&request=GetMap&version=1.1.1&layers=pub%3AWHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW&styles=3601&format=application/json;type=geojson&transparent=true&cql_filter=include&srs=EPSG%3A4326&width=645&height=728&bbox=-144.19403793672322,45.39637993438814,-108.99384262912152,62.632414448856416
+`https://openmaps.gov.bc.ca/geo/pub/WHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW/ows?service=WMS&request=GetMap&version=1.1.1&layers=pub%3AWHSE_IMAGERY_AND_BASE_MAPS.GSR_SCHOOLS_K_TO_12_SVW&styles=3601&format=application/json;type=geojson&transparent=true&cql_filter=include&srs=EPSG%3A4326&width=645&height=728&bbox=-144.19403793672322,45.39637993438814,-108.99384262912152,62.632414448856416`
  
 
