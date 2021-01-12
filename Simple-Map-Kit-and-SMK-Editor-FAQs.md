@@ -51,11 +51,12 @@ Functionally, the SMK supports:
 
 **I created a map then moved on to other things. How do I edit the map now?**
 
-If you created the site in C:\apps\, for example, then there should be a directory in there, C:\apps\<name of site>
+If you created the site in C:\apps\, then there should be a directory in there, for example: 
+`C:\apps\<site name>`
 
 e.g. C:\apps\smk-fap
 
-Open the Windows command prompt (Start...cmd), navigate to C:\apps\<name of site> and then run “smk edit”; this will fire up the SMK Editor for you.
+Open the Windows command prompt (Start...cmd), navigate to C:\apps\smk-fap and then run “smk edit”; this will fire up the SMK Editor for you.
 
 Note: The syntax prompt indicates _smk edit [-p port]_ but you don’t have to specify a port if you use the defaults.
 
