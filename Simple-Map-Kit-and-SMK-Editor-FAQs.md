@@ -55,9 +55,9 @@ If you created the site in C:\apps\, for example, then there should be a directo
 
 e.g. C:\apps\smk-fap
 
-Open the Windows command prompt (Start...cmd) and then run “smk edit”; this will fire up the SMK Editor for you.
+Open the Windows command prompt (Start...cmd), navigate to C:\apps\<name of site> and then run “smk edit”; this will fire up the SMK Editor for you.
 
-The syntax indicates _smk edit [-p port]_ but you don’t have to specify a port if you use the defaults.
+Note: The syntax prompt indicates _smk edit [-p port]_ but you don’t have to specify a port if you use the defaults.
 
 **What does the SMK output?**
 
