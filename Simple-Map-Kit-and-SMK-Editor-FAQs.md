@@ -3,6 +3,7 @@
 [Node JS](https://nodejs.org/en/)  is a JavaScript runtime built on Chrome's V8 JavaScript engine.
 The smk-cli tool is written in Javascript, and needs the NodeJS runtime in order to run on your machine.
 
+
 **What is the difference between SMK and the SMK-CLI products?**
 
 SMK is the Javascript library that provides the map functions. 
@@ -12,6 +13,7 @@ SMK always needs to be started with a configuration, telling it what layers and 
 SMK-CLI is a tool for constructing this configuration and testing it via the SMK Editor.
 SMK-CLI can also create a new skeleton web page to start a new application.
 
+
 **Do I need to write code to make a map with SMK?**
 
 The SMK includes many web mapping features.  If out of the box functionality is sufficient to your business/end user needs then you do not have to write code.  The SMK Editor will create all code that is required to run a map.
@@ -20,13 +22,16 @@ The SMK includes many web mapping features.  If out of the box functionality is 
 
 The creation of a map using the SMK Editor requires little to no code writing skills whatsoever.  However, what is created will need to be stored somewhere in order to maintain and possibly deploy it to a hosting environment.  Code management skills (experience with GitHub or similar) are beneficial in taking what you've created to a Production state.
 
+
 **Can I write code for the Simple Map Kit?**
 
 Yes - the SMK is an open source project hosted in GitHub under the Apache 2.0 license.  We welcome constructive input from anyone and code contributions from the Developer Community.
 
+
 **Can I write code for a map I've created?**
 
 Yes - configuration files, HTML, and Javascript can be modified to customize what the SMK Editor created for you.  Caveat: significant changes may not be interpreted well by the SMK Editor.  Once you start down this path you are leaving the Editor realm and entering Experienced Developer territory - proceed with caution!
+
 
 **What functionality is included in the SMK?**
 
@@ -42,6 +47,36 @@ Functionally, the SMK supports:
 - finding the best route between points
 - marking the map with annotations
 - measuring distances and areas
+
+
+**I created a map then moved on to other things. How do I edit the map now?**
+
+If you created the site in C:\apps\, for example, then there should be a directory in there, C:\apps\<name of site>
+
+e.g. C:\apps\smk-fap
+
+Open the Windows command prompt (Start...cmd) and then run “smk edit”; this will fire up the SMK Editor for you.
+
+The syntax indicates _smk edit [-p port]_ but you don’t have to specify a port if you use the defaults.
+
+**What does the SMK output?**
+
+The SMK writes a series of files to your project directory.  Notably an “index.html” and an “smk-config.json” along with a host of other files on which they are dependent. The result is you can pick it up and port it to any web space and run your site.  The “smk-config.json” is strictly configuration for your site.  All the calls to Leaflet, etc. reside within the SMK itself.  Your index.html needs to reference an instance of the SMK whether that is within your deployment or external to it.  There could be reasons for either case.  More info on this architectural matter to come...
+
+
+**“DataBC says it can provide hosting for a fee” – What are the costs?**
+DataBC offers hosting on the OpenShift platform “for a fee” as the intentionally vague product flyer stated.  OpenShift is a great environment for high traffic/high availability sites.  This service is currently free to us but we expect the group managing it to implement cost recovery in the coming months.  At that point it would cease to be free to us and also to our downstream clients.  Unfortunately, no number is available because it is yet unknown.  If you’re not concerned with high traffic and vanity URLs, you could consider hosting your SMK site on GitHub pages.  More info on this architectural matter to come...
+
+
+**Can SMK generate a map consuming data stored outside of BCGW, such as on an FTP, GitHub or in ArcGIS Online?**
+
+In terms of data access in SMK, currently the options in the SMK Editor are:
+* DataBC Layers, i.e. you can live stream BCGW data via the MPCM layer catalog (same as iMapBC)
+* WMS Layers, i.e. you can live stream image overlay of BCGW data via Geoserver WMS
+* Vector Layers, i.e. you can import GeoJSON, KML, Shapefile, CSV files into your site or make feature requests (WFS/WMS) from any Geoserver instance; if you want to cluster or heatmap data this is the option you want to use
+
+There is room for expansion; please submit requests and uses cases via the SMK GitHub Issues page: https://github.com/bcgov/smk/issues 
+
 
 **I want to use Geoserver layers on my map but the number of features returned seems limited.  What's the deal?**
 
