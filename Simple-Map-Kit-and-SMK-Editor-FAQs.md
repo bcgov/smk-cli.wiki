@@ -60,11 +60,11 @@ Note: The syntax prompt indicates `smk edit [-p port]`but you don’t have to sp
 
 **What does the SMK output?**
 
-The SMK writes a series of files to your project directory.  Notably an “index.html” and an “smk-config.json” along with a host of other files on which they are dependent. The result is you can pick it up and port it to any web space and run your site.  The “smk-config.json” is strictly configuration for your site.  All the calls to Leaflet, etc. reside within the SMK itself.  Your index.html needs to reference an instance of the SMK whether that is within your deployment or external to it.  There could be reasons for either case.  More info on this architectural matter to come...
+The SMK writes a series of files to your project directory.  Notably an “index.html” and an “smk-config.json” along with a host of other files on which they are dependent. The result is you can pick it up and port it to any web space and run your site.  The “smk-config.json” is strictly configuration for your site.  All the calls to Leaflet, etc. reside within the SMK itself.  Your index.html needs to reference an instance of the SMK whether that is within your deployment or external to it.  There could be reasons for either case.  _More info on this architectural matter to come..._
 
 
 **“DataBC says it can provide hosting for a fee” – What are the costs?**
-DataBC offers hosting on the OpenShift platform “for a fee” as the intentionally vague product flyer stated.  OpenShift is a great environment for high traffic/high availability sites.  This service is currently free to us but we expect the group managing it to implement cost recovery in the coming months.  At that point it would cease to be free to us and also to our downstream clients.  Unfortunately, no number is available because it is yet unknown.  If you’re not concerned with high traffic and vanity URLs, you could consider hosting your SMK site on GitHub pages.  More info on this architectural matter to come...
+DataBC offers hosting on the OpenShift platform “for a fee” as the intentionally vague product flyer stated.  OpenShift is a great environment for high traffic/high availability sites.  This service is currently free to us but we expect the group managing it to implement cost recovery in the coming months.  At that point it would cease to be free to us and also to our downstream clients.  Unfortunately, no number is available because it is yet unknown.  If you’re not concerned with high traffic and vanity URLs, you could consider hosting your SMK site on GitHub pages.  `More info on this architectural matter to come...`
 
 
 **Can SMK generate a map consuming data stored outside of BCGW, such as on an FTP, GitHub or in ArcGIS Online?**
@@ -74,7 +74,7 @@ In terms of data access in SMK, currently the options in the SMK Editor are:
 * WMS Layers, i.e. you can live stream image overlay of BCGW data via Geoserver WMS
 * Vector Layers, i.e. you can import GeoJSON, KML, Shapefile, CSV files into your site or make feature requests (WFS/WMS) from any Geoserver instance; if you want to cluster or heatmap data this is the option you want to use
 
-There is room for expansion; please submit requests and uses cases via the SMK GitHub Issues page: https://github.com/bcgov/smk/issues 
+There is room for expansion; please submit requests and uses cases via the [SMK GitHub Issues page](https://github.com/bcgov/smk/issues)
 
 
 **I want to use Geoserver layers on my map but the number of features returned seems limited.  What's the deal?**
