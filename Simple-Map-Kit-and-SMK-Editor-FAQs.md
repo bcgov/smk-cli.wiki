@@ -62,7 +62,7 @@ The SMK writes a series of files to your project directory.  Notably an “index
 
 
 **“DataBC says it can provide hosting for a fee” – What are the costs?**
-DataBC offers hosting on the OpenShift platform “for a fee” as the intentionally vague product flyer stated.  OpenShift is a great environment for high traffic/high availability sites.  This service is currently free to us but we expect the group managing it to implement cost recovery in the coming months.  At that point it would cease to be free to us and also to our downstream clients.  Unfortunately, no number is available because it is yet unknown.  If you’re not concerned with high traffic and vanity URLs, you could consider hosting your SMK site on GitHub pages.  
+DataBC offers hosting on the OpenShift platform “for a fee” as the intentionally vague product flyer stated.  OpenShift is a great environment for high traffic/high availability sites.  This service is currently free to us but we expect the group managing it to implement cost recovery in the coming months.  At that point it would cease to be free to us and also to our downstream clients.  Unfortunately, no number is available because it is yet unknown.
 
 
 **Can SMK generate a map consuming data stored outside of BCGW, such as on an FTP, GitHub or in ArcGIS Online?**
